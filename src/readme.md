@@ -4,7 +4,7 @@
 
 
 
-![Fotografia principal do protótipo](media/foto-principal.jpg)
+![Fotografia principal do protótipo](prototipo1.jpg)
 
 **Dupla:** [Marta Saporiti] · [Tamara Payer]\
 **Turma:** [TJ]\
@@ -30,7 +30,7 @@ Explores personal space and human connection through projected light, showing th
 In the same way, our LED stripe turns invisible distance and proximity between two points into a tangible luminous encounter.
 
 
-![Referência visual](media/referencia-01.jpg)
+![Referência visual](reference.png)
 
 ## c) Inputs / Outputs
 
@@ -46,7 +46,7 @@ In the same way, our LED stripe turns invisible distance and proximity between t
 
 ## Esquema do circuito
 
-![Circuit schematic](media/esquema.png)
+![Circuit schematic](schema.jpeg)
 
 | Arduino Pin | Connected to |
 |-------------|--------------|
@@ -104,9 +104,9 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 
 [Fotografias do protótipo e vídeo de demonstração (máx. 60 s).]
 
-![Protótipo em uso](media/prototipo-01.jpg)
+![Protótipo em uso](prototipo2.jpg)
 
-**Vídeo:** [link para YouTube / Vimeo, ou ficheiro em `media/`]
+**Vídeo:** (https://youtu.be/Lzcg5vlpBdc?is=e2bRfaaNTM54ePBV)]
 
 ## Processo
 
@@ -122,8 +122,8 @@ Gemini was used to help structure, translate, and write the documentation in thi
 ## Como reproduzir este projeto
 
 1. Clonar o repositório e abri-lo no VSCode com a extensão **PlatformIO** (**PIO Home → Projects → Add Existing**).
-2. Montar o circuito segundo o [esquema](#esquema-do-circuito).
-3. Ligar o Arduino por USB e fazer **Upload**.
-4. Abrir o **Serial Monitor** (9600 baud) para ver os valores lidos.
+2. Montar o circuito segundo o [esquema](schema.jpeg).
+4. Ligar o Arduino por USB e fazer **Upload**.
+5. Abrir o **Serial Monitor** (9600 baud) para ver os valores lidos.
 
 Guia completo: [Computação Física com Arduino](https://hacktoimprove.com/classes/Recursos/ComputacaoFisicaArduino/)
