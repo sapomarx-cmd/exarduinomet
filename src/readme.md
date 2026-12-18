@@ -4,7 +4,7 @@
 
 
 
-![Fotografia principal do protótipo]
+![Fotografia principal do protótipo prototipo1.jpg] 
 (prototipo1.jpg) 
 
 **Dupla:** [Marta Saporiti] · [Tamara Payer]\
