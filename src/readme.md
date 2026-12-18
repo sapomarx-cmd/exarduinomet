@@ -4,7 +4,8 @@
 
 
 
-![Fotografia principal do protótipo](prototipo1.jpg)
+![Fotografia principal do protótipo]
+prototipo1.jpg 
 
 **Dupla:** [Marta Saporiti] · [Tamara Payer]\
 **Turma:** [TJ]\
@@ -30,7 +31,8 @@ Explores personal space and human connection through projected light, showing th
 In the same way, our LED stripe turns invisible distance and proximity between two points into a tangible luminous encounter.
 
 
-![Referência visual](reference.png)
+![Referência visual]
+reference.png 
 
 ## c) Inputs / Outputs
 
@@ -46,7 +48,8 @@ In the same way, our LED stripe turns invisible distance and proximity between t
 
 ## Esquema do circuito
 
-![Circuit schematic](schema.jpeg)
+![Circuit schematic]
+schema.jpeg 
 
 | Arduino Pin | Connected to |
 |-------------|--------------|
@@ -104,9 +107,10 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 
 [Fotografias do protótipo e vídeo de demonstração (máx. 60 s).]
 
-![Protótipo em uso](prototipo2.jpg)
+![Protótipo em uso]
+prototipo2.jpg
 
-**Vídeo:** (https://youtu.be/Lzcg5vlpBdc?is=e2bRfaaNTM54ePBV)]
+**Vídeo:** (https://youtu.be/Lzcg5vlpBdc?is=e2bRfaaNTM54ePBV)
 
 ## Processo
 
