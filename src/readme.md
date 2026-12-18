@@ -120,14 +120,3 @@ prototipo2.jpg
 ## Uso de IA
 
 Gemini was used to help structure, translate, and write the documentation in this `README.md` based on the Arduino code and concept developed by the pair.
-
----
-
-## Como reproduzir este projeto
-
-1. Clonar o repositório e abri-lo no VSCode com a extensão **PlatformIO** (**PIO Home → Projects → Add Existing**).
-2. Montar o circuito segundo o [esquema](schema.jpeg).
-4. Ligar o Arduino por USB e fazer **Upload**.
-5. Abrir o **Serial Monitor** (9600 baud) para ver os valores lidos.
-
-Guia completo: [Computação Física com Arduino](https://hacktoimprove.com/classes/Recursos/ComputacaoFisicaArduino/)
