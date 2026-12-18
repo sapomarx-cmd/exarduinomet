@@ -4,7 +4,7 @@
 
 
 
-![Fotografia principal do protótipo] (media/prototipo1.jpg)
+![Fotografia principal do protótipo](media/prototipo1.jpg)
 
 **Dupla:** [Marta Saporiti] · [Tamara Payer]\
 **Turma:** [TJ]\
